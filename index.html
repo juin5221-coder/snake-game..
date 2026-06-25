@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>&#36138;&#21507;&#34503;</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-label="&#36138;&#21507;&#34503;&#23567;&#28216;&#25103;">
+        <header class="topbar">
+          <div>
+            <h1>&#36138;&#21507;&#34503;</h1>
+            <p>&#21507;&#21040;&#26524;&#23454;&#65292;&#36991;&#24320;&#22681;&#21644;&#33258;&#24049;&#30340;&#36523;&#20307;&#12290;</p>
+          </div>
+          <div class="stats" aria-label="&#28216;&#25103;&#25968;&#25454;">
+            <div>
+              <span>&#20998;&#25968;</span>
+              <strong id="score">0</strong>
+            </div>
+            <div>
+              <span>&#26368;&#20339;</span>
+              <strong id="best">0</strong>
+            </div>
+          </div>
+        </header>
+
+        <div class="board-wrap">
+          <canvas id="board" width="600" height="600" aria-label="&#28216;&#25103;&#26827;&#30424;"></canvas>
+          <div id="overlay" class="overlay">
+            <strong id="overlayTitle">&#20934;&#22791;&#24320;&#22987;</strong>
+            <span id="overlayText">&#25353;&#31354;&#26684;&#25110;&#28857;&#20987;&#24320;&#22987;</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="startBtn" type="button">&#24320;&#22987;</button>
+          <button id="pauseBtn" type="button">&#26242;&#20572;</button>
+          <button id="restartBtn" type="button">&#37325;&#24320;</button>
+        </div>
+
+        <div class="touch-pad" aria-label="&#35302;&#23631;&#26041;&#21521;&#38190;">
+          <button class="ghost" type="button" tabindex="-1"></button>
+          <button data-dir="up" type="button" aria-label="&#21521;&#19978;">&#8593;</button>
+          <button class="ghost" type="button" tabindex="-1"></button>
+          <button data-dir="left" type="button" aria-label="&#21521;&#24038;">&#8592;</button>
+          <button data-dir="down" type="button" aria-label="&#21521;&#19979;">&#8595;</button>
+          <button data-dir="right" type="button" aria-label="&#21521;&#21491;">&#8594;</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
